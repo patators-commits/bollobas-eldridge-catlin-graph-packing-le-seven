@@ -1,0 +1,31 @@
+{
+  "title": "Graph Packing Under the Bollob\u00e1s\u2013Eldridge\u2013Catlin Bound When One Maximum Degree Is at Most One or the Common Order Is at Most Seven",
+  "upload_type": "software",
+  "description": "<p>Machine-checked Lean 4.37.1 formalization of Graph Packing Under the Bollob\u00e1s\u2013Eldridge\u2013Catlin Bound When One Maximum Degree Is at Most One or the Common Order Is at Most Seven (proved theorems: Matboy.bec_min_le_one, Matboy.bec_le_seven). The standard packing definition requires a genuine matching argument for arbitrary graph orders, with the order-at-most-seven case following from the degree bound. Verified with zero sorry, zero native_decide, Paradox/Mutation Gate, Clean-Room Sol audit, and 3-kernel lake comparator (Lean v4.37.1, NanoDa, con-ron).</p>",
+  "creators": [
+    {
+      "name": "Voskresenskii, Aleksei",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0001-8385-9704"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib4",
+    "formal verification",
+    "math.CO"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25601139",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/patators-commits/bollobas-eldridge-catlin-graph-packing-le-seven",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
